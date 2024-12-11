@@ -7,7 +7,8 @@
 <details>
     <summary> 🗣 데일리 스크럼 </summary>
 
-- [12월 11일 수요일](/241211-데일리스크럼.md)
+- [12월 11일 수요일](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/241211-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [12월 12일 목요일](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/241211-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 <details>
@@ -24,5 +25,4 @@
 
 ## Ground Rule
 
-- [git commit 규칙]()
 - [코딩 컨벤션]()
