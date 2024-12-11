@@ -7,7 +7,7 @@
 <details>
     <summary> 🗣 데일리 스크럼 </summary>
 
-- [12월 11일 수요일]()
+- [12월 11일 수요일](/241211-데일리스크럼.md)
 </details>
 
 <details>
