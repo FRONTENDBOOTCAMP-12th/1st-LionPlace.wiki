@@ -27,7 +27,7 @@ export default defineConfig({
 
 ### scss.d.ts 파일
 
-![scss.d.ts파일 위치](scss.d.ts파일-위치.png)
+![scss.d.ts파일 위치](./scss.d.ts파일-위치.png)
 
 `scss.d.ts` 파일을 해당 위치에 위치시킵니다.
 
