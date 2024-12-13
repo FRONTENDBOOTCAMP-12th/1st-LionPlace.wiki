@@ -27,3 +27,7 @@
 ## Ground Rule
 
 - [코딩 컨벤션](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+## ETC
+
+- [Lit,Sass 컴포넌트 생성 가이드]()
