@@ -36,3 +36,4 @@
 ## ETC
 
 - [Lit,Sass 컴포넌트 생성 가이드](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/Vite-Lit-Sass%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [HTML 태그 가이드](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/Vite-Lit-Sass%EA%B0%80%EC%9D%B4%EB%93%9C)
