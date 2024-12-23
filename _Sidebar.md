@@ -38,3 +38,4 @@
 
 - [Lit,Sass 컴포넌트 생성 가이드](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/Vite-Lit-Sass%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [HTML 태그 가이드](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/html%ED%83%9C%EA%B7%B8-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [중간점검 피드백](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/%EC%A4%91%EA%B0%84%EC%A0%90%EA%B2%80-%ED%94%BC%EB%93%9C%EB%B0%B1)

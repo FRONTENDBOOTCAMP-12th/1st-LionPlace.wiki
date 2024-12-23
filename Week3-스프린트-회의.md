@@ -30,5 +30,4 @@
 
 ## 수정해야 될 사항
 
-- 중간 평가 피드백 받은 부분
-- ()[]
+- [중간점검 피드백](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/%EC%A4%91%EA%B0%84%EC%A0%90%EA%B2%80-%ED%94%BC%EB%93%9C%EB%B0%B1)
