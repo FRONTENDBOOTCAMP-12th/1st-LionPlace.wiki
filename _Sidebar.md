@@ -21,6 +21,7 @@
 - [12월 29일 일요일](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/241229-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [12월 30일 월요일](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/241230-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [12월 31일 화요일](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/241231-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [1월 2일 목요일](https://github.com/FRONTENDBOOTCAMP-12th/1st-LionPlace/wiki/250102-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 <details>
